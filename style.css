@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f4f9;
+  color: #333;
+ width: 50%;
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+
+
+}
+
+
+header {
+  background: #4a90e2;
+  color: white;
+  padding: 1rem 2rem;
+ 
+}
+
+header h1 {
+  font-size: 1.5rem;
+}
+
+#addBtn {
+  background: white;
+  color: #4a90e2;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ;
+}
+
+#addBtn:hover {
+  background: #e6e6e6;
+}
+
+main {
+  flex: 1;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.empty-text {
+  grid-column: 1/-1;
+  text-align: center;
+  color: #777;
+}
+
+.note {
+background-color: rgb(209, 233, 184);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.note textarea {
+  flex: 1;
+  resize: none;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.note .tools {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.note .tools button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #4a90e2;
+  transition: 0.2s;
+}
+
+.note .tools button:hover {
+  color: #333;
+}
